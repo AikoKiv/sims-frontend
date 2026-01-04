@@ -1,4 +1,4 @@
-const API = 'hhttps://sims-backend-2kr1.onrender.com/students';
+const API = 'https://sims-backend-2kr1.onrender.com/students';
 
 
 const form = document.getElementById('studentForm');
